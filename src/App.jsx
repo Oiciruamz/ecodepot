@@ -250,8 +250,21 @@ function App() {
                     )}
 
                     {cameraError && (
-                      <div className="absolute inset-0 flex items-center justify-center bg-slate-900/70 px-4 text-center text-sm font-semibold text-red-200">
-                        {cameraError}
+                      <div className="absolute inset-0">
+                        <img
+                          src="https://images.unsplash.com/photo-1619876301195-15d87fdd1cb9?auto=format&fit=crop&w=1000&q=80"
+                          alt="Fondo de error de escaneo"
+                          className="h-full w-full object-cover"
+                        />
+                        <div className="absolute inset-0 bg-red-200/70" />
+                        <div className="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+                          <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-white shadow-soft sm:h-16 sm:w-16">
+                            <XCircle size={36} />
+                          </div>
+                          <p className="max-w-[280px] text-2xl font-extrabold leading-tight text-black sm:text-4xl">
+                            Error en el escaneo, pasar a control manual
+                          </p>
+                        </div>
                       </div>
                     )}
                   </div>
